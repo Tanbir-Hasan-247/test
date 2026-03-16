@@ -1,0 +1,16 @@
+{% extends 'base.html' %} {% block content %}
+<div class="container mt-4">
+  <h1>Task Details</h1>
+  <p>Name: {{ name }}</p>
+  <p>Age: {{ age }}</p>
+  <p>City: {{ city }}</p>
+  <p>Hobbies:</p>
+  <ul>
+    {% for hobby in hobbies %} {% if hobby == 'coding' %}
+    <li>{{name}} Loves {{ hobby }}</li>
+    {% elif  %}
+    {% endif %} {% endfor %}
+  </ul>
+</div>
+
+{% endblock %}
